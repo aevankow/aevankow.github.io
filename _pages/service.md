@@ -5,6 +5,9 @@ permalink: /service/
 author_profile: true
 ---
 
+## Upcoming
+
+* Dec 2026 **Lichen Walk Co-Leader**, [Philadelphia Mycology Club](https://phillymycoclub.com/), Philadelphia, USA
 
 ## Interactive Outreach and Science Communication
 

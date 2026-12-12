@@ -5,6 +5,9 @@ permalink: /teaching/
 author_profile: true
 ---
 
+## Upcoming
+
+* Jun 6 - 12, 2027 **"[Intro to Macrolichens](https://www.eaglehill.us/programs/sems-weeklong/calendar-weeklong.shtml)"** Lecturer and Course Organizer at Eagle Hill Institute, in Steuben, ME, USA.
 
 ## University Teaching
 

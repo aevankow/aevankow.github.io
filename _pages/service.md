@@ -7,7 +7,7 @@ author_profile: true
 
 ## Upcoming
 
-* Dec 2026 **Lichen Walk Co-Leader**, [Philadelphia Mycology Club](https://phillymycoclub.com/), Philadelphia, USA
+Jun 2027 "Introduction to Macrolichens"
 
 ## Interactive Outreach and Science Communication
 
@@ -17,7 +17,7 @@ author_profile: true
 
 ![Lichen Walk](https://aevankow.github.io/images/lichenwalk.png)
 
-* Dec 2025 **Lichen Walk Co-Leader**, [Philadelphia Mycology Club](https://phillymycoclub.com/), Philadelphia, USA
+* Dec 2025, 2026 **Lichen Walk Co-Leader**, [Philadelphia Mycology Club](https://phillymycoclub.com/), Philadelphia, USA
 
 * Sep 2021 **"Sopptur i Botanisk hagen" Co-leader**, [Oslo Botanical Garden](https://www.nhm.uio.no/english/exhibitions/botanical-garden/), Norway
   

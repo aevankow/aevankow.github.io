@@ -43,6 +43,8 @@ Guest Researcher / Visiting Scholar Affiliations
 Updates
 ======
 
+**14 Dec 2026** Registration is open for the week-long seminar "[Introduction to Macrolichens](https://www.eaglehill.us/programs/sems-weeklong/calendar-weeklong.shtml)" at Eagle Hill Institute, June 6 - 12, 2027. 
+
 **3 Nov 2026** New published research article "[*Ochrolechia pseudopallescens* new to Europe](https://www.researchgate.net/publication/417397849_Ochrolechia_pseudopallescens_new_to_Europe)"
 
 **25 Aug 2026** New blog post "[First Annotations on UNITE with PlutoF](https://aevankow.github.io/blog-post-8/)"
